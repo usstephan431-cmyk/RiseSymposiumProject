@@ -42,6 +42,8 @@ The student's program rule: **AI use must be disclosed, and AI may provide *assi
 - **Subway entries:** *MBTA Gated Station Entries* (MassDOT Open Data Portal, CSV). **30-minute bins**, by station + line, **2014–present**, ~1–2 month delay. Faregate taps only. North Station is gated (Green + Orange lines).
   - Caveat: **commuter rail is NOT gated** — CR-bound fans don't appear. We measure *subway* egress specifically.
   - Quirk: entries can be non-integer per line; sum across a station's lines.
+  - Analysis window: use **October through April** as the primary MBTA study window, because that matches the main Celtics/Bruins game season and keeps game days comparable to non-game control days from the same seasonal period.
+  - Robustness check: do **not** discard May through September entirely; use those months as a baseline/sensitivity check for broader year-round MBTA trends, so any October-April game-day effect is not mistaken for normal seasonal ridership variation.
 - **Events + attendance:** Basketball-Reference (Celtics) and Hockey-Reference (Bruins) — date, start time, attendance, opponent, playoff status. Load via `pandas.read_html` or CSV export; throttle requests.
 - **Weather:** NOAA or Meteostat (Boston Logan) — nightly temperature, precipitation.
 - Note: student should still open the file and confirm 30-min bins + that North Station appears before building anything.
