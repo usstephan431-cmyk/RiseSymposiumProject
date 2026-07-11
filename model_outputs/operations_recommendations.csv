@@ -1,0 +1,5 @@
+decision_question,result,operational_use
+How large is the typical event shock?,Median observed peak excess is 1622 entries above baseline.,Sets the scale of post-event staffing and platform monitoring.
+How fast does the crowd fall by half?,Median observed half-life is 17.0 minutes after the station peak.,Measures how quickly the worst crowd pressure eases.
+How long should extra support stay active?,Median return-to-normal is 50.7 minutes; 75th percentile is 56.8 minutes. Normal is defined as within 71.3 entries of baseline.,A practical rule for how long to keep extra staffing or service attention at North Station.
+What kind of bottleneck does the shape suggest?,Best-fit shape is linear_constant_drain (throughput-limited / constant-drain pattern).,"prioritize train capacity, platform flow, and keeping post-event service active through the clearance window"

@@ -1,0 +1,8 @@
+model_name,feature,mae_increase_min,mae_increase_std_min,rank
+random_forest,observed_half_life_min,8.57304618676068,1.1739890328737836,1
+random_forest,minutes_from_estimated_end_to_peak,0.7568532453973624,0.33809662174909627,2
+random_forest,peak_excess_entries,0.7383425740081206,0.1866939993377749,3
+random_forest,event_day_bucket,0.006720931835402721,0.019301931997130137,4
+random_forest,sport,0.0015587149168969283,0.002564953932601303,5
+random_forest,attendance,0.0012743667772580735,0.0016233467995705243,6
+random_forest,season_type,0.0,0.0,7
